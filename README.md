@@ -1,56 +1,90 @@
-# Welcome to your Expo app 👋
+# FinTrack – Personal Finance Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A personal finance tracking mobile application built with **React Native, Expo, and TypeScript**. FinTrack helps users manage their income and expenses, monitor their spending habits, and keep track of their budgets.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Dashboard** – View total balance, income, and expenses.
+- **Transaction Management** – Add and delete income and expense transactions.
+- **Transaction Search** – Search transactions by description or category.
+- **Transaction Filters** – Filter transactions by type and category.
+- **Statistics** – View financial summaries and spending insights.
+- **Budget Tracking** – Monitor your budget.
+- **Local Database** – Store transactions using SQLite.
+- **Bottom Tab Navigation** – Easily navigate between the main screens.
+
+## Tech Stack
+
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- SQLite
+- React Navigation
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Expo Go app on your mobile device
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/fairuza987/FinTrack.git
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd FinTrack
+   ```
+
+3. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Start the Expo development server:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+5. Scan the QR code using Expo Go to run the application on your phone.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+FinTrack/
+├── src/
+│   ├── app/
+│   │   ├── tabs/
+│   │   ├── add-transaction.tsx
+│   │   ├── budget.tsx
+│   │   └── statistics.tsx
+│   └── context/
+│       └── TransactionsContext.tsx
+├── app.json
+├── package.json
+└── README.md
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Future Improvements
 
-### Other setup steps
+- Monthly budget notifications
+- Expense charts and visual reports
+- Export financial reports
+- Improved user interface and experience
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Author
 
-## Learn more
+GitHub: [@fairuza987](https://github.com/fairuza987)
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+*FinTrack is a personal portfolio project developed to practise mobile application development using React Native and Expo.*
